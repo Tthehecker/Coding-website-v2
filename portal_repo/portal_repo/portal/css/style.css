@@ -1,0 +1,17 @@
+body{font-family:system-ui,Arial;margin:0;color:#111}
+.site-header{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:#222;color:#fff}
+.header-controls input, .header-controls select{padding:6px;margin-left:8px}
+.main-layout{display:flex;min-height:calc(100vh - 60px)}
+.sidebar{width:160px;padding:12px;background:#f4f4f4}
+.content{flex:1;padding:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.card{border:1px solid #ccc;padding:12px;border-radius:6px;background:#fff}
+.card h4{margin:0 0 8px}
+.card p{margin:0 0 10px;font-size:14px;color:#333}
+.card .actions button{margin-right:8px;padding:6px 8px}
+.modal{position:fixed;left:0;right:0;top:0;bottom:0;background:rgba(0,0,0,0.6);display:flex;align-items:center;justify-content:center}
+.modal.hidden{display:none}
+.modal-inner{width:90%;height:80%;background:#fff;padding:8px;position:relative}
+#modalFrame{width:100%;height:calc(100% - 40px)}
+#modalClose{position:absolute;top:6px;right:6px}
+.admin-link{color:#fff;border:1px solid #fff;padding:6px;border-radius:4px;text-decoration:none}

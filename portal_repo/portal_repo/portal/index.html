@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Project Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>My Project Portal</h1>
+    <div class="header-controls">
+      <input id="search" placeholder="Search projects..." />
+      <select id="langFilter">
+        <option value="">All languages</option>
+        <option>HTML</option><option>JavaScript</option><option>Python</option><option>Java</option><option>C</option>
+      </select>
+      <a href="admin.html" class="admin-link">Admin</a>
+    </div>
+  </header>
+
+  <div class="main-layout">
+    <aside class="sidebar">
+      <h3>Filters</h3>
+      <div><button data-lang="">All</button></div>
+      <div><button data-lang="HTML">HTML</button></div>
+      <div><button data-lang="JavaScript">JavaScript</button></div>
+      <div><button data-lang="Python">Python</button></div>
+    </aside>
+
+    <main class="content">
+      <div id="projectsGrid" class="grid"></div>
+    </main>
+  </div>
+
+  <!-- modal for HTML previews -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-inner">
+      <button id="modalClose">Close</button>
+      <iframe id="modalFrame" src="" frameborder="0"></iframe>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

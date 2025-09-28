@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Admin</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <header class="site-header"><h1>Admin Panel</h1></header>
+  <main style="padding:12px">
+    <div id="loginBox">
+      <h3>Login</h3>
+      <input id="username" placeholder="username"><br><br>
+      <input id="password" type="password" placeholder="password"><br><br>
+      <button id="loginBtn">Login</button>
+      <p id="loginMsg"></p>
+    </div>
+
+    <div id="dashboard" style="display:none">
+      <h3>Projects</h3>
+      <div id="projectList"></div>
+
+      <h3>Add / Edit project</h3>
+      <div>
+        <input id="pId" placeholder="id"><br>
+        <input id="pTitle" placeholder="title"><br>
+        <input id="pLang" placeholder="language"><br>
+        <input id="pRunType" placeholder='runType ("html", "stackblitz", "replit")'><br>
+        <input id="pPath" placeholder="path or runURL"><br>
+        <textarea id="pDesc" placeholder="description"></textarea><br>
+        <button id="addUpdate">Add / Update</button>
+        <button id="exportJson">Export projects.json</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/admin.js"></script>
+  <!-- Optional bcrypt for hashed passwords -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bcryptjs/2.4.3/bcrypt.min.js"></script>
+</body>
+</html>

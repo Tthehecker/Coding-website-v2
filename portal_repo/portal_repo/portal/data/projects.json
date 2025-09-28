@@ -1,0 +1,67 @@
+[
+  {
+    "id": "html-hello",
+    "title": "HTML Hello Page",
+    "description": "A small HTML page that says Hello.",
+    "language": "HTML",
+    "tags": [
+      "beginner",
+      "web"
+    ],
+    "runType": "html",
+    "path": "/projects/html/hello-world/index.html",
+    "thumbnail": "/portal/assets/thumbs/html-hello.png"
+  },
+  {
+    "id": "js-counter",
+    "title": "JS Click Counter",
+    "description": "A tiny JS + HTML app that counts clicks.",
+    "language": "JavaScript",
+    "tags": [
+      "web",
+      "interactive"
+    ],
+    "runType": "html",
+    "path": "/projects/javascript/counter/index.html",
+    "thumbnail": "/portal/assets/thumbs/js-counter.png"
+  },
+  {
+    "id": "py-hello",
+    "title": "Python Hello",
+    "description": "Simple Python script that prints Hello.",
+    "language": "Python",
+    "tags": [
+      "console"
+    ],
+    "runType": "replit",
+    "runURL": "https://replit.com/github/YOUR_GITHUB_USERNAME/your-repo/tree/main/projects/python/hello_python",
+    "path": "/projects/python/hello_python/hello.py",
+    "thumbnail": "/portal/assets/thumbs/py-hello.png"
+  },
+  {
+    "id": "java-hello",
+    "title": "Java HelloWorld",
+    "description": "Simple HelloWorld in Java.",
+    "language": "Java",
+    "tags": [
+      "console"
+    ],
+    "runType": "replit",
+    "runURL": "https://replit.com/github/YOUR_GITHUB_USERNAME/your-repo/tree/main/projects/java/hello_java",
+    "path": "/projects/java/hello_java/HelloWorld.java",
+    "thumbnail": "/portal/assets/thumbs/java-hello.png"
+  },
+  {
+    "id": "c-hello",
+    "title": "C Hello",
+    "description": "Simple C program that prints Hello.",
+    "language": "C",
+    "tags": [
+      "console"
+    ],
+    "runType": "replit",
+    "runURL": "https://replit.com/github/YOUR_GITHUB_USERNAME/your-repo/tree/main/projects/c/hello_c",
+    "path": "/projects/c/hello_c/hello.c",
+    "thumbnail": "/portal/assets/thumbs/c-hello.png"
+  }
+]
